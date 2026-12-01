@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0 — 2026-12-01
+
+### Version bump
+- htmx 4 (`next`): 4.0.1 → 4.0.2. Alpine.js 3.17.5 and htmx 2.0.11 unchanged.
+
+### Guidance changes (htmx 4 column only)
+- `hx-sse` / `hx-ws` extensions: legacy `sse-*` and `ws-*` attributes are no longer accepted; use `hx-sse:*` / `hx-ws:*` (4.0.2 release note: "legacy `sse-*` and `ws-*` attributes removed from `hx-sse` and `hx-ws`"). File: `skills/htmx/references/htmx-attributes.md`.
+
 ## 2.1.0 — 2026-11-03
 
 ### Version bump
