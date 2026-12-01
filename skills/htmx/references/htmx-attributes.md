@@ -1,6 +1,6 @@
 # htmx — Attribute, Config, Event and Header Reference (2.x and 4)
 
-Columns marked **2.x** describe htmx 2.0.11; **4** describes htmx 4.0.1 (differences from 4.0.0 are called out). Unmarked text applies to both.
+Columns marked **2.x** describe htmx 2.0.11; **4** describes htmx 4.0.2 (differences from 4.0.0 are called out). Unmarked text applies to both.
 
 ## Contents
 
@@ -373,12 +373,12 @@ Community (notable): `alpine-morph`, `class-tools`, `json-enc`, `loading-states`
 
 ### 4
 
-All official extensions ship inside `htmx.org@4.0.1/dist/ext/<name>.js`; including the script activates it. Optional allow-list: `<meta name="htmx-config" content='{"extensions": "sse, preload"}'>` using registration names (`hx-sse.js` → `sse`, `hx-preload.js` → `preload`, `htmx-2-compat.js` → `compat`). The `htmax.js` bundle packs core plus the most common extensions.
+All official extensions ship inside `htmx.org@4.0.2/dist/ext/<name>.js`; including the script activates it. Optional allow-list: `<meta name="htmx-config" content='{"extensions": "sse, preload"}'>` using registration names (`hx-sse.js` → `sse`, `hx-preload.js` → `preload`, `htmx-2-compat.js` → `compat`). The `htmax.js` bundle packs core plus the most common extensions.
 
 | Extension | Purpose |
 |-----------|---------|
-| `hx-sse` | `hx-sse:connect="/events"`, `hx-sse:close="done"`; named events become DOM events (`hx-trigger="progress from:body"`). Any `hx-get` whose response is `text/event-stream` streams |
-| `hx-ws` | `hx-ws:connect`, `hx-ws:send`; messages swap into the connect element's target |
+| `hx-sse` | `hx-sse:connect="/events"`, `hx-sse:close="done"`; named events become DOM events (`hx-trigger="progress from:body"`). Any `hx-get` whose response is `text/event-stream` streams. Legacy `sse-*` attributes are not accepted as of 4.0.2 |
+| `hx-ws` | `hx-ws:connect`, `hx-ws:send`; messages swap into the connect element's target. Legacy `ws-*` attributes are not accepted as of 4.0.2 |
 | `hx-multipart` | `multipart/mixed` streaming responses |
 | `hx-preload` | `hx-preload="mousedown|mouseover|<event>"`, `timeout:2s`; sends `HX-Preloaded: true` |
 | `hx-ptag` | Skip unchanged polls via `HX-PTag` |
