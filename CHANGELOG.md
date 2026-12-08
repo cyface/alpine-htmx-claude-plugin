@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.1 — 2026-12-08
+
+### Version bump
+- Alpine.js: 3.17.5 → 3.17.6 (release note: "Includes security fixes for attribute binding and CSP expression evaluation. Updating is recommended."). htmx 2.0.11 and htmx 4.0.2 unchanged.
+
+### Guidance changes
+- None (version pins only). The 3.17.6 release note lists no new directives, modifiers or behavior changes.
+
 ## 2.2.0 — 2026-12-01
 
 ### Version bump
