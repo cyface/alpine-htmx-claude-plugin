@@ -420,7 +420,7 @@ Must be registered synchronously (from `interceptInit` or on an already-initiali
 `@alpinejs/csp` (same version as core) replaces `eval`-based evaluation with a parser. Load it *instead of* the core script and add a `nonce` if your policy needs one:
 
 ```html
-<script defer nonce="…" src="https://cdn.jsdelivr.net/npm/@alpinejs/csp@3.17.5/dist/cdn.min.js"></script>
+<script defer nonce="…" src="https://cdn.jsdelivr.net/npm/@alpinejs/csp@3.17.6/dist/cdn.min.js"></script>
 ```
 
 Supported in expressions: literals, property paths (`user.name`, `items[0]`), comparison and logical operators, ternaries, string concatenation, assignment to top-level properties, `count++`, method calls on data (`items.push(x)`), `x-model="user.name"`.

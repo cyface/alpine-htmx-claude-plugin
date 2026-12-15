@@ -24,8 +24,8 @@ Current stable line: **3.17.x** (no v4 exists). Everything below is v3.
 
 ```html
 <!-- Plugins first, then core. Pin a real version in production. -->
-<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/focus@3.17.5/dist/cdn.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/focus@3.17.6/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"></script>
 <style>[x-cloak] { display: none !important; }</style>
 ```
 
